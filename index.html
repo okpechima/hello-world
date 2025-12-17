@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .calculator {
+        border-color: white;
+        width: 300px;
+        height: 500px;
+        /* border: dashed; */
+        box-shadow: 0px 5px 5px;
+        margin-left: 25px;
+        margin-top: 20px;
+        border-radius: 7px;
+      }
+      .aa {
+        /* display: flex; */
+        padding-top: 20px;
+        margin-top: 20px;
+        margin-left: 15px;
+        padding-left: 100px;
+        height: 70px;
+        border-color: blue;
+        box-shadow: 0px 0px 5px;
+        border-radius: 5px;
+      }
+      .ab{
+        padding-left: 50px;
+        margin-left: 20px;
+        margin-top: 40px;
+        background-color: gray;
+        border-color: white;
+        color: white;
+        font-weight: bold;
+        /* border: none; */
+        border-style: dotted;
+        /* box-shadow: 0px, 5px, 5px; */
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      .ac{
+       padding-left: 50px;
+       margin-left: 20px;
+       margin-bottom: 30px;
+       background-color: gray;
+        color: white;
+        border-style: dotted;
+        border-color: white;
+        font-weight: bold;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      .ad{
+        padding-left: 50px;
+        margin-left: 30px;
+        color: white;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color:white;
+        border-style: dotted;
+
+      }
+      .ae{
+        padding-left: 50px;
+        margin-left: 20px;
+        margin-bottom: 30px;
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .af{
+        padding-left: 50px;
+        margin-left: 20px;
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .ag{
+        padding-left: 50px;
+        margin-left: 30px;
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .ah{
+       padding-left: 50px;
+        margin-left: 20px;
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .ai{
+       padding-left: 50px;
+        margin-left: 20px;
+        margin-bottom: 25px;
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .aj{
+       padding-left: 50px;
+        margin-left: 30px;
+        /* background-color: red; */
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .ak{
+        padding-left: 50px;
+        margin-left:23px;
+        /* background-color: red; */
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .ba{
+        padding-left: 50px;
+        margin-left: 20px;
+        margin-top: 10px;
+        /* background-color: red; */
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .bc{
+        padding-left: 50px;
+        margin-left: 30px;
+        margin-top: 10px;
+        /* background-color: red; */
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .bd{
+        padding-left: 50px;
+        margin-left: 20px;
+        margin-top: 10px;
+        /* background-color: red; */
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .be{
+        padding-left: 50px;
+        margin-left: 25px;
+        margin-top: 30px;
+        /* background-color: red; */
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .bf{
+        padding-left: 40px;
+        margin-left: 30px;
+        margin-top: 10px;
+        /* background-color: red; */
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .bg{
+       padding-left: 40px;
+        margin-left: 106px;
+        margin-top: 30px;
+        /* background-color: red; */
+        color: white;
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: gray;
+        font-weight: bold;
+        border-color: white;
+        border-style: dotted;
+      }
+      .bg-video {
+    position:absolute;
+    left: 0;
+    width: 50%;
+    height: 82%;
+    object-fit: cover;
+    z-index: -1;
+    margin-left: 30px;
+    border-radius: 5px;
+    
+  }
+    </style>
+  </head>
+  <body>
+    <div class="calculator">
+      <video class="bg-video" autoplay loop muted playsinline>
+        <source src="image/EPIC Relaxing Juggernaut _ Escape to a Mythical Forest_ Relaxing Piano_ Synth and Nature Sounds(MP4).mp4" type="video/mp4" />
+      </video>
+      <div>
+        <input type="number" class="aa" />
+        <!-- <div class="ab"> -->
+          <input type="button" value="1" class="ae"/>
+          <input type="button" value="2" class="ac"/>
+          <input type="button" value="3" class="ad"/>
+        <!-- </div> -->
+
+        <!-- <div class="ac"> -->
+          <input type="button" value="4" class="ae"/>
+          <input type="button" value="5" class="ae"/>
+          <input type="button" value="6" class="ae"/>
+        <!-- </div> -->
+
+        <!-- <div class="ad"> -->
+          <input type="button" value="7" class="ah"/>
+          <input type="button" value="8" class="ai"/>
+          <input type="button" value="9" class="aj"/>
+        <!-- </div> -->
+         <input type="button" value="-" class="ba">
+        <!-- <div class="ae"> -->
+          <input type="button" value="0" class="ak">
+        <!-- </div> -->
+         <input type="button" value="+" class="bc">
+         <input type="button" value="/" class="bd">
+         <input type="button" value="*" class="be">
+         <input type="button" value="<---" class="bf">
+         <input type="button" value="AC" class="bg">
+      </div>
+      <img src="image/EPIC Relaxing Juggernaut _ Escape to a Mythical Forest_ Relaxing Piano_ Synth and Nature Sounds(MP4).mp4" alt="" cl>
+    </div>
+  </body>
+  <script>
+    function add(a, b) {
+      let z = a + b;
+      return;
+    }
+
+    function subtract(a, b) {
+      let z = a - b;
+      return;
+    }
+
+    function multiply(a, b) {
+      let z = a * b;
+      return;
+    }
+
+    function divide(a, b) {
+      let z = a / b;
+      return;
+    }
+
+    function modulus(a, b) {
+      let z = a % b;
+      return;
+    }
+
+    function percent(a) {
+      let z = a / 100;
+      return;
+    }
+  </script>
+</html>
